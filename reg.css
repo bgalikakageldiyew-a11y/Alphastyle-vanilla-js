@@ -1,0 +1,100 @@
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/4img.jpeg') center/cover no-repeat;
+    height: 100vh;
+    color: white;
+}
+/* .card-img-top {
+    height: 300px;
+    object-fit: cover;
+} */
+.navbar-scrolled {
+    background-color: rgba(0,0,0,0.9) !important;
+    transition: all 0.3s;
+}
+.img-fluid{
+    height: 390px;
+    width: 300px;
+    margin: 4px;
+}
+
+/* Специальный класс для темной темы */
+body.dark-mode {
+    background-color: #121212 !important;
+    color: #ffffff !important;
+}
+
+/* Перекрашиваем светлые секции */
+body.dark-mode .bg-light {
+    background-color: #1e1e1e !important;
+}
+
+/* Перекрашиваем карточки товаров */
+body.dark-mode .card {
+    background-color: #252525 !important;
+    color: #ffffff !important;
+    border: 1px solid #333 !important;
+}
+
+/* Исправляем цвет текста в карточках */
+body.dark-mode .card-text, 
+body.dark-mode .text-muted {
+    color: #bbb !important;
+}
+
+/* Делаем навигацию темнее при скролле */
+body.dark-mode .navbar.bg-dark {
+    background-color: #000000 !important;
+}
+
+/* Контейнер для прокрутки */
+.slider-wrapper {
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none; /* Скрыть скроллбар в Firefox */
+    -ms-overflow-style: none; /* Скрыть скроллбар в IE */
+    padding-bottom: 20px;
+}
+
+.slider-wrapper::-webkit-scrollbar {
+    display: none; /* Скрыть скроллбар в Chrome/Safari */
+}
+
+/* Кнопки-стрелки */
+.slider-btn {
+    position: absolute;
+    top: 55%;
+    transform: translateY(-50%);
+    width: 45px;
+    height: 45px;
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    z-index: 10;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: 0.3s;
+}
+
+.slider-btn:hover {
+    opacity: 1;
+    scale: 1.1;
+}
+
+.prev-btn { left: -20px; }
+.next-btn { right: -20px; }
+
+/* Адаптивность для мобильных: кнопки поменьше */
+@media (max-width: 768px) {
+    .prev-btn { left: 0; }
+    .next-btn { right: 0; }
+}
+
+
+#contacts{
+    padding: 0 0 20px 0; 
+}
+
+.container{
+    margin: 100px 0 0 0;
+}
